@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Jackson Lawrence: AI Engineer, Full-Stack Developer, and Graphic Designer" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/header-mobile.svg" />
+    <img src="./assets/header.svg" width="100%" alt="Jackson Lawrence: AI Engineer, Full-Stack Developer, and Graphic Designer" />
+  </picture>
 </p>
 
 <p align="center">
@@ -18,16 +21,19 @@ I also design: posters, brochures, exhibition booths, and marketing campaigns. A
 **I'm available immediately** for on-site, hybrid, or remote roles in Indonesia and abroad.
 
 <p align="center">
-  <img src="./assets/numbers.svg" width="100%" alt="4.00 GPA, 200 students taught, over 360 design pieces, over 200,000 campaign views" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/numbers-mobile.svg" />
+    <img src="./assets/numbers.svg" width="100%" alt="4.00 GPA, 200 students taught, over 360 design pieces, over 200,000 campaign views" />
+  </picture>
 </p>
 
 ## Featured projects
 
 <p align="center">
-  <a href="https://reply-leads-assistant-jacksonciek.netlify.app"><img src="./assets/project-leads.svg" width="49%" alt="Reply Leads Assistant live demo" /></a>
-  <a href="https://ai-virtual-office-jacksonciek.vercel.app"><img src="./assets/project-office.svg" width="49%" alt="AI Virtual Office live demo" /></a>
-  <a href="https://kc.umn.ac.id/id/eprint/48128/"><img src="./assets/project-thesis.svg" width="49%" alt="Hate speech and toxic span detection thesis" /></a>
-  <a href="https://interactive-tower-realistic.jacksonciek.workers.dev"><img src="./assets/project-tours.svg" width="49%" alt="Interactive 3D property tour, tower demo" /></a>
+  <a href="https://reply-leads-assistant-jacksonciek.netlify.app"><img src="./assets/project-leads.svg" width="400" alt="Reply Leads Assistant live demo" /></a>
+  <a href="https://ai-virtual-office-jacksonciek.vercel.app"><img src="./assets/project-office.svg" width="400" alt="AI Virtual Office live demo" /></a>
+  <a href="https://kc.umn.ac.id/id/eprint/48128/"><img src="./assets/project-thesis.svg" width="400" alt="Hate speech and toxic span detection thesis" /></a>
+  <a href="https://interactive-tower-realistic.jacksonciek.workers.dev"><img src="./assets/project-tours.svg" width="400" alt="Interactive 3D property tour, tower demo" /></a>
 </p>
 
 - **[Reply Leads Assistant](https://reply-leads-assistant-jacksonciek.netlify.app)** reads WhatsApp replies from property leads, detects intent, and drafts a response for a person to review. It handled around 108 leads across two events.<br><sub>React, Cloudflare Workers, Hono, Supabase, Gemini API</sub>
@@ -53,7 +59,10 @@ I also design: posters, brochures, exhibition booths, and marketing campaigns. A
 ## Tech stack
 
 <p align="center">
-  <img src="./assets/stack.svg" width="100%" alt="Scrolling list of technologies I work with, listed in full below" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg" />
+    <img src="./assets/stack.svg" width="100%" alt="Scrolling list of technologies I work with, listed in full below" />
+  </picture>
 </p>
 
 <details>
@@ -74,12 +83,10 @@ I also design: posters, brochures, exhibition booths, and marketing campaigns. A
 
 ## Experience
 
-| Role | Where | When |
-|---|---|---|
-| **AI Engineer Intern** | CV. Inovasi Artificial Intelligence Indonesia (AI.DECE) | Feb 2025 – Feb 2026 |
-| **Digital Marketing Consultant** | Bangsar Heights Pavilion Sdn. Bhd., Malaysia (remote) | Nov 2024 – Feb 2026 |
-| **Research & Development Intern** | PT. Quantum Infra Solusindo | Feb 2025 – Apr 2025 |
-| **Lab Teaching Assistant & Open Lecture Tutor** | Universitas Multimedia Nusantara | Feb 2024 – Jun 2025 |
+- **AI Engineer Intern**, CV. Inovasi Artificial Intelligence Indonesia (AI.DECE)<br><sub>Feb 2025 – Feb 2026</sub>
+- **Digital Marketing Consultant**, Bangsar Heights Pavilion Sdn. Bhd., Malaysia (remote)<br><sub>Nov 2024 – Feb 2026</sub>
+- **Research & Development Intern**, PT. Quantum Infra Solusindo<br><sub>Feb 2025 – Apr 2025</sub>
+- **Lab Teaching Assistant & Open Lecture Tutor**, Universitas Multimedia Nusantara<br><sub>Feb 2024 – Jun 2025</sub>
 
 <details>
 <summary><b>What I did there</b></summary>
