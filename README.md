@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://jacksonciek.my.id"><img src="./assets/link-website.svg" height="44" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/jackson-lawrence-ciek/"><img src="./assets/link-linkedin.svg" height="44" alt="LinkedIn" /></a>
-  <a href="mailto:jacksonciek@gmail.com"><img src="./assets/link-email.svg" height="44" alt="Email" /></a>
-  <a href="https://www.instagram.com/jacksonciek/"><img src="./assets/link-instagram.svg" height="44" alt="Instagram" /></a>
+  <a href="https://jacksonciek.my.id"><img src="./assets/link-website.svg" height="38" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jackson-lawrence-ciek/"><img src="./assets/link-linkedin.svg" height="38" alt="LinkedIn" /></a>
+  <a href="mailto:jacksonciek@gmail.com"><img src="./assets/link-email.svg" height="38" alt="Email" /></a>
+  <a href="https://www.instagram.com/jacksonciek/"><img src="./assets/link-instagram.svg" height="38" alt="Instagram" /></a>
 </p>
 
 ## About me
