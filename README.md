@@ -1,125 +1,120 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:58A6FF&height=220&section=header&text=Hi%20There,%20I'm%20Jackson%20Lawrence&fontSize=38&fontAlignY=35&animation=fadeIn&textColor=ffffff&desc=Creative%20Technologist%20-%20Software%20Engineer%20-%20AI%20and%20ML%20-%20Digital%20Marketing&descAlignY=55&descSize=16&descTextColor=ffffff" alt="Header banner"/>
+  <img src="./assets/header.svg" width="100%" alt="Jackson Lawrence: AI Engineer, Full-Stack Developer, and Graphic Designer" />
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Fresh+CS+Graduate+(4.0+GPA);AI+Engineer+Intern;Full+Stack+Developer;Digital+Marketing+Consultant;Creative+Technologist;Math+Olympian+Turned+Coder" alt="Typing SVG" />
-  </a>
+  <a href="https://jacksonciek.my.id"><img src="./assets/link-website.svg" height="44" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jackson-lawrence-ciek/"><img src="./assets/link-linkedin.svg" height="44" alt="LinkedIn" /></a>
+  <a href="mailto:jacksonciek@gmail.com"><img src="./assets/link-email.svg" height="44" alt="Email" /></a>
+  <a href="https://www.instagram.com/jacksonciek/"><img src="./assets/link-instagram.svg" height="44" alt="Instagram" /></a>
 </p>
+
+## About me
+
+I'm an Informatics graduate of **Universitas Multimedia Nusantara**, named **Best Graduate among all students** with a 4.00/4.00 GPA and a full merit scholarship. I spent a year as an AI Engineer Intern delivering LLM, RAG, and data pipeline solutions for client companies.
+
+I also design: posters, brochures, exhibition booths, and marketing campaigns. And I enjoy explaining complex ideas simply, which is how I ended up teaching 200 students.
+
+**I'm available immediately** for on-site, hybrid, or remote roles in Indonesia and abroad.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Work-brightgreen?style=for-the-badge" alt="Open to Work"/>
-  <img src="https://img.shields.io/badge/📍-Tangerang%2C%20Indonesia-blue?style=for-the-badge" alt="Location"/>
-  <img src="https://img.shields.io/badge/GPA-4.0%2F4.0-gold?style=for-the-badge" alt="GPA"/>
-  <img src="https://komarev.com/ghpvc/?username=Jacksonciek&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="./assets/numbers.svg" width="100%" alt="4.00 GPA, 200 students taught, over 360 design pieces, over 200,000 campaign views" />
 </p>
 
----
+## Featured projects
 
-## <picture><img src="https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width="30px"></picture> About Me
+<p align="center">
+  <a href="https://reply-leads-assistant-jacksonciek.netlify.app"><img src="./assets/project-leads.svg" width="49%" alt="Reply Leads Assistant live demo" /></a>
+  <a href="https://ai-virtual-office-jacksonciek.vercel.app"><img src="./assets/project-office.svg" width="49%" alt="AI Virtual Office live demo" /></a>
+  <a href="https://kc.umn.ac.id/id/eprint/48128/"><img src="./assets/project-thesis.svg" width="49%" alt="Hate speech and toxic span detection thesis" /></a>
+  <a href="https://interactive-tower-realistic.jacksonciek.workers.dev"><img src="./assets/project-tours.svg" width="49%" alt="Interactive 3D property tour, tower demo" /></a>
+</p>
 
-<picture><img align="right" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" width="220px"></picture>
+- **[Reply Leads Assistant](https://reply-leads-assistant-jacksonciek.netlify.app)** reads WhatsApp replies from property leads, detects intent, and drafts a response for a person to review. It handled around 108 leads across two events.<br><sub>React, Cloudflare Workers, Hono, Supabase, Gemini API</sub>
+- **[AI Virtual Office](https://ai-virtual-office-jacksonciek.vercel.app)** is a 3D office where AI employees check invoices, watch stock, and answer policy questions with cited sources. People approve the exceptions.<br><sub>React, Three.js, Vite, MQTT</sub>
+- **[Hate Speech & Toxic Span Detection](https://kc.umn.ac.id/id/eprint/48128/)** is my thesis: one model, trained on 40,000 Indonesian, English, and code-mixed samples, that classifies hate speech and finds the exact toxic words.<br><sub>BLOOM-560M, multi-task learning, CRF</sub>
+- **Interactive 3D Property Tours** cover a [high-rise tower](https://interactive-tower-realistic.jacksonciek.workers.dev) and a [two-storey residence](https://interactive-residence.jacksonciek.workers.dev), set in a city of about 11,000 buildings rebuilt from OpenStreetMap.<br><sub>Next.js, React Three Fiber, Three.js, Blender</sub>
 
-I'm a **creative technologist** — I've never wanted to choose between the logical and the creative, so I bring both to everything I build.
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-- 🎓 Fresh Computer Science (Informatics) graduate of **Universitas Multimedia Nusantara**, finishing with a **4.0 GPA across all 8 semesters** on a full merit scholarship
-- 🤖 Ex **AI Engineer Intern** @ AI.DECE — built AI dashboards, chatbots, and RAG pipelines for real client businesses
-- 📈 Ex **Digital Marketing Consultant** @ a Malaysia-based property developer — led social media, ad campaigns, and visual branding for property launches across Indonesia & Malaysia
-- 🧠 Spent my final year researching **multilingual NLP** for my undergraduate thesis — hate speech detection in Indonesian-English code-mixed text
-- 👨‍🏫 Taught **200+ students** as a Lab Teaching Assistant across 4 different CS courses (OOP, Algorithms & Data Structures, Database Systems, Intro to Multimedia Technology)
-- 🥇 Math Olympiad medalist — multiple Silver/Bronze awards at **AIMO, TIMO, HKIMO & SEAMO** (2017–2019)
-- 🌏 Speak **6 languages**: Indonesian, Hokkien, English, Chinese, Korean & Japanese
-- 🚀 Open to roles in **Software Engineering, Data/AI, Web Development, or Digital Marketing & Design**
+| Project | What it is | Built with |
+|---|---|---|
+| [AI Business Tools](https://jacksonciek.my.id/code) | Invoice OCR, document search with cited answers, accounting file reading, LaTeX reports, and proofreading | OpenAI API, LangChain, RAG, Flask, React |
+| [Creative Concept Management](https://ccm.jacksonciek.workers.dev) | Trilingual event organizer site with floor-plan booth booking and a 3D venue view | Next.js, TypeScript, Three.js, Supabase |
+| [Banana Leaf Disease Classification](https://jacksonciek.my.id/code/banana-leaf-cnn) | Team-built image classifier with 98% accuracy | Python, CNN, VGG16 |
+| [Economic Growth & Energy Use](https://jacksonciek.my.id/code/gdp-energy-asia) | Regression on ten years of data from Asian countries | R, RStudio |
+| [Ascents](https://ascents.netlify.app) | Animated explorer for live Pokemon API data | React, Framer Motion, GSAP |
+| [EcoFoods](https://jacksonciek.my.id/code/ecofoods) | Android app against food waste, with biometric login | Kotlin, Jetpack Compose, Firebase |
 
-<br clear="right"/>
+</details>
 
-## 🛠️ Tech Stack
+## Tech stack
 
-<table>
-  <tr>
-    <td><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=py,java,php,js,ts,c" height="40"/></td>
-  </tr>
-  <tr>
-    <td><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,html,css,bootstrap" height="40"/></td>
-  </tr>
-  <tr>
-    <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,laravel,mysql" height="40"/></td>
-  </tr>
-  <tr>
-    <td><b>AI / Data</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" height="28"/>
-      <img src="https://img.shields.io/badge/RAG-4B5563?style=for-the-badge" height="28"/>
-      <img src="https://skillicons.dev/icons?i=py" height="28"/>
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tools & Design</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,docker,rabbitmq,figma,ps,vscode" height="40"/></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Scrolling list of technologies I work with, listed in full below" />
+</p>
 
-## 💼 Experience Highlights
+<details>
+<summary><b>Full list</b></summary>
+<br>
+
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL, R, JavaScript, TypeScript, PHP, Java, Kotlin, C, C++ |
+| AI and machine learning | LLMs, RAG, LangChain, OpenAI API, Gemini API, NLP, OCR, TensorFlow, OpenCV |
+| Data | Pandas, NumPy, Jupyter Notebook, Excel, Streamlit, regression, clustering, data validation |
+| Databases | MySQL, Supabase, Firebase, ChromaDB, Weaviate, ERD modeling, normalization |
+| Web | React, Next.js, Node.js, Laravel, Flask, REST API, Tailwind CSS, Three.js, HTML/CSS |
+| Tools and platforms | Git, GitHub, Docker, RabbitMQ, Cloudflare Workers, Postman, Claude Code |
+| Design and media | Figma, Blender, Photoshop, Illustrator, Lightroom, Premiere Pro, After Effects |
+
+</details>
+
+## Experience
 
 | Role | Where | When |
 |---|---|---|
-| 🤖 AI Engineer Intern | AI.DECE | Feb 2025 – Feb 2026 |
-| 📊 Digital Marketing Consultant | Bangsar Heights Pavilion Sdn Bhd, Malaysia | Nov 2024 – Feb 2026 |
-| 🛠️ R&D Intern | PT. Quantum Infra Solusindo — RabbitMQ + Next.js dashboard | Mar 2025 – Apr 2025 |
-| 👨‍🏫 Lab Teaching Assistant | Universitas Multimedia Nusantara — 4 courses, 200+ students | 2024 – 2025 |
-| 💻 Web Developer | UMN ECO 2024 & Infinite UMN 2024 — React + Laravel | 2024 |
+| **AI Engineer Intern** | CV. Inovasi Artificial Intelligence Indonesia (AI.DECE) | Feb 2025 – Feb 2026 |
+| **Digital Marketing Consultant** | Bangsar Heights Pavilion Sdn. Bhd., Malaysia (remote) | Nov 2024 – Feb 2026 |
+| **Research & Development Intern** | PT. Quantum Infra Solusindo | Feb 2025 – Apr 2025 |
+| **Lab Teaching Assistant & Open Lecture Tutor** | Universitas Multimedia Nusantara | Feb 2024 – Jun 2025 |
 
-## 🏆 Achievements & Certifications
+<details>
+<summary><b>What I did there</b></summary>
+<br>
 
-- 🎓 4.0 GPA, full merit scholarship — all 8 semesters at UMN
-- 🥈 Silver & Bronze medals — AIMO, TIMO, HKIMO, SEAMO Mathematical Olympiads (2017–2019)
-- 📜 IT Specialist – Artificial Intelligence (Certiport)
-- 📜 Huawei Talent HCIA-AI V3.5
-- 📜 Competitive Programming · Python (Intro & Intermediate)
+- **AI.DECE:** built a reporting assistant that turns plain-language questions into SQL, charts, and Excel exports with cited sources; pipelines that turn scanned contracts and bank statements into structured data; and a RAG credit-analysis assistant.
+- **Bangsar Heights Pavilion:** ran campaigns for three property developments in Indonesia and Malaysia, producing the design, video, and photography, with over 200,000 views.
+- **Quantum Infra Solusindo:** built a real-time infusion-pump dashboard for hospitals with Next.js, RabbitMQ, and HL7 device messages.
+- **UMN:** taught four lab courses across five classes, rated 93.71 to 98.85 out of 100, and gave four open lectures.
 
-## 📊 GitHub Stats
+**Organizations and volunteering**
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Jacksonciek&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Jackson's GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jacksonciek&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
-</div>
+- Event Committee, Creative Concept Management, Medan (Jan 2023 – present)
+- Web Developer & Person in Charge, Wihara Ekayana Serpong (Feb – May 2025)
+- Web Developer, UMN ECO 2024 and Infinite UMN 2024 (Apr – Dec 2024)
+- Person in Charge, PPIF UMN 2024, onboarding 300 students (Feb – Sep 2024)
+- Person in Charge, MC, and Marketing Team, Campus Visit UMN 2023 (Feb 2023 – Feb 2024)
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=Jacksonciek&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-</div>
+</details>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jacksonciek&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%"/>
-</div>
+## Awards and certifications
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Jacksonciek&theme=tokyonight&no-frame=true&row=1&column=6" alt="Trophies"/>
-</div>
+- **Full merit scholarship**, Universitas Multimedia Nusantara (2022 – 2026)
+- **International Mathematics Olympiads**, 6 silver and 2 bronze: TIMO, HKIMO, AIMO, SEAMO (2017 – 2019)
+- **IT Specialist, Artificial Intelligence**, Pearson (Aug 2026)
+- **PTE Academic 66/90** (Oct 2026) and **TOEIC 890/990** (Jul 2026)
+- **Huawei Talent HCIA-AI V3.5 Course** (Feb 2024)
 
-## 🐍 Contribution Snake
+I speak Indonesian and Hokkien natively, and English and Mandarin fluently.
+
+## Contributions
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/github-contribution-grid-snake.svg" />
-    <img alt="A snake animation eating through my GitHub contribution graph" src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/github-contribution-grid-snake.svg" width="100%"/>
+    <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake eating through my GitHub contribution graph" />
   </picture>
 </p>
-
-> This one needs a one-time setup — see `snake.yml` below.
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/jackson-lawrence-ciek/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://www.instagram.com/jacksonciek/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="mailto:jacksonciek@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
-
-<p align="center"><i>⭐ Thanks for stopping by — feel free to explore my pinned repos below!</i></p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:58A6FF&height=120&section=footer"/>
