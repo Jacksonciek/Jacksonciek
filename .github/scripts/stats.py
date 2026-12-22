@@ -156,7 +156,7 @@ def city(weeks, w, total):
     peak = max(c for wk in weeks for _, c in wk) or 1
     shades = [("#22375A", "#2C4A78", "#4A74B3"), ("#2F6CA8", "#438CCB", "#6CB8FF"), ("#C07E1F", "#DC9A35", "#FFB84D"), ("#B94A2E", "#DB6243", "#FF7A59")]
     a, b = .8, .8
-    body = text(28, 46, "Contribution city", 24, TXT, 700) + text(28, 76, f"{total:,} contributions. Taller means a busier day.", 19)
+    body = text(28, 46, "Contribution city", 24, TXT, 700) + text(28, 76, f"{total:,} contributions in {"a year" if n > 40 else f"{n} weeks"}. Taller is busier.", 19)
     for i, wk in enumerate(weeks):
         for d, c in wk:
             j = (d.weekday() + 1) % 7
