@@ -30,10 +30,9 @@ I also design: posters, brochures, exhibition booths, and marketing campaigns. A
 **I'm available immediately** for on-site, hybrid, or remote roles in Indonesia and abroad.
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/numbers-mobile.svg" />
-    <img src="./assets/numbers.svg" width="100%" alt="4.00 GPA, 200 students taught, over 360 design pieces, over 200,000 campaign views" />
-  </picture>
+  <a href="https://jacksonciek.my.id/code"><img src="./assets/pillar-build.svg" width="270" alt="Build: 108 leads handled by my WhatsApp AI assistant, plus LLM and RAG tools for client companies" /></a>
+  <a href="https://jacksonciek.my.id"><img src="./assets/pillar-design.svg" width="270" alt="Design: 360+ pieces, from posters to exhibition booths, and campaigns with over 200,000 views" /></a>
+  <a href="#experience"><img src="./assets/pillar-teach.svg" width="270" alt="Teach: 200 students across four lab courses, rated 93.71 to 98.85 out of 100" /></a>
 </p>
 
 ## Featured projects
@@ -134,6 +133,13 @@ I also design: posters, brochures, exhibition booths, and marketing campaigns. A
 I speak Indonesian and Hokkien natively, and English and Mandarin fluently.
 
 ## GitHub stats
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-months-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-months.svg" width="100%" alt="Contributions per month over the last year, with my busiest day and month" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-overview.svg" width="400" alt="Contributions, commits, public repos, and active days" />
