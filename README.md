@@ -35,59 +35,31 @@ I also design: posters, brochures, exhibition booths, and marketing campaigns. A
   <a href="#experience"><img src="./assets/pillar-teach.svg" width="270" alt="Teach: 200 students across four lab courses, rated 93.71 to 98.85 out of 100" /></a>
 </p>
 
-## Featured projects
+## Projects
 
 <p align="center">
-  <a href="https://reply-leads-assistant-jacksonciek.netlify.app"><img src="./assets/project-leads.svg" width="400" alt="Reply Leads Assistant live demo" /></a>
-  <a href="https://ai-virtual-office-jacksonciek.vercel.app"><img src="./assets/project-office.svg" width="400" alt="AI Virtual Office live demo" /></a>
-  <a href="https://kc.umn.ac.id/id/eprint/48128/"><img src="./assets/project-thesis.svg" width="400" alt="Hate speech and toxic span detection thesis" /></a>
-  <a href="https://interactive-tower-realistic.jacksonciek.workers.dev"><img src="./assets/project-tours.svg" width="400" alt="Interactive 3D property tour, tower demo" /></a>
+  <a href="https://reply-leads-assistant-jacksonciek.netlify.app"><picture><source media="(max-width: 600px)" srcset="./assets/project-leads-mobile.svg" /><img src="./assets/project-leads.svg" width="49%" alt="Reply Leads Assistant: reads WhatsApp replies from property leads and drafts responses for a person to send" /></picture></a>
+  <a href="https://ai-virtual-office-jacksonciek.vercel.app"><picture><source media="(max-width: 600px)" srcset="./assets/project-office-mobile.svg" /><img src="./assets/project-office.svg" width="49%" alt="AI Virtual Office: a 3D office where AI employees work across eight departments" /></picture></a>
+  <a href="https://kc.umn.ac.id/id/eprint/48128/"><picture><source media="(max-width: 600px)" srcset="./assets/project-thesis-mobile.svg" /><img src="./assets/project-thesis.svg" width="49%" alt="Hate speech and toxic span detection, my thesis: 90.24% sentence F1, 96.57% AUC-ROC" /></picture></a>
+  <a href="https://interactive-tower-realistic.jacksonciek.workers.dev"><picture><source media="(max-width: 600px)" srcset="./assets/project-tours-mobile.svg" /><img src="./assets/project-tours.svg" width="49%" alt="Interactive 3D property tours of a tower and a residence" /></picture></a>
+  <a href="https://jacksonciek.my.id/code"><picture><source media="(max-width: 600px)" srcset="./assets/more-tools-mobile.svg" /><img src="./assets/more-tools.svg" width="32.5%" alt="AI Business Tools: OCR, document search with cited answers, and proofreading" /></picture></a>
+  <a href="https://ccm.jacksonciek.workers.dev"><picture><source media="(max-width: 600px)" srcset="./assets/more-ccm-mobile.svg" /><img src="./assets/more-ccm.svg" width="32.5%" alt="Creative Concept Management: event organizer site with booth booking" /></picture></a>
+  <a href="https://jacksonciek.my.id/code/banana-leaf-cnn"><picture><source media="(max-width: 600px)" srcset="./assets/more-leaf-mobile.svg" /><img src="./assets/more-leaf.svg" width="32.5%" alt="Banana leaf disease classifier with 98% accuracy" /></picture></a>
+  <a href="https://jacksonciek.my.id/code/gdp-energy-asia"><picture><source media="(max-width: 600px)" srcset="./assets/more-energy-mobile.svg" /><img src="./assets/more-energy.svg" width="32.5%" alt="Economic growth and energy use analysis across Asia" /></picture></a>
+  <a href="https://ascents.netlify.app"><picture><source media="(max-width: 600px)" srcset="./assets/more-ascents-mobile.svg" /><img src="./assets/more-ascents.svg" width="32.5%" alt="Ascents: animated Pokemon explorer" /></picture></a>
+  <a href="https://jacksonciek.my.id/code/ecofoods"><picture><source media="(max-width: 600px)" srcset="./assets/more-ecofoods-mobile.svg" /><img src="./assets/more-ecofoods.svg" width="32.5%" alt="EcoFoods: Android app against food waste" /></picture></a>
 </p>
 
-- **[Reply Leads Assistant](https://reply-leads-assistant-jacksonciek.netlify.app)** reads WhatsApp replies from property leads, detects intent, and drafts a response for a person to review. It handled around 108 leads across two events.<br><sub>React, Cloudflare Workers, Hono, Supabase, Gemini API</sub>
-- **[AI Virtual Office](https://ai-virtual-office-jacksonciek.vercel.app)** is a 3D office where AI employees check invoices, watch stock, and answer policy questions with cited sources. People approve the exceptions.<br><sub>React, Three.js, Vite, MQTT</sub>
-- **[Hate Speech & Toxic Span Detection](https://kc.umn.ac.id/id/eprint/48128/)** is my thesis: one model, trained on 40,000 Indonesian, English, and code-mixed samples, that classifies hate speech and finds the exact toxic words.<br><sub>BLOOM-560M, multi-task learning, CRF</sub>
-- **Interactive 3D Property Tours** cover a [high-rise tower](https://interactive-tower-realistic.jacksonciek.workers.dev) and a [two-storey residence](https://interactive-residence.jacksonciek.workers.dev), set in a city of about 11,000 buildings rebuilt from OpenStreetMap.<br><sub>Next.js, React Three Fiber, Three.js, Blender</sub>
-
-<details>
-<summary><b>More projects</b></summary>
-<br>
-
-| Project | What it is | Built with |
-|---|---|---|
-| [AI Business Tools](https://jacksonciek.my.id/code) | Invoice OCR, document search with cited answers, accounting file reading, LaTeX reports, and proofreading | OpenAI API, LangChain, RAG, Flask, React |
-| [Creative Concept Management](https://ccm.jacksonciek.workers.dev) | Trilingual event organizer site with floor-plan booth booking and a 3D venue view | Next.js, TypeScript, Three.js, Supabase |
-| [Banana Leaf Disease Classification](https://jacksonciek.my.id/code/banana-leaf-cnn) | Team-built image classifier with 98% accuracy | Python, CNN, VGG16 |
-| [Economic Growth & Energy Use](https://jacksonciek.my.id/code/gdp-energy-asia) | Regression on ten years of data from Asian countries | R, RStudio |
-| [Ascents](https://ascents.netlify.app) | Animated explorer for live Pokemon API data | React, Framer Motion, GSAP |
-| [EcoFoods](https://jacksonciek.my.id/code/ecofoods) | Android app against food waste, with biometric login | Kotlin, Jetpack Compose, Firebase |
-
-</details>
+<p align="center"><sub>Click a card to open it. Also live: the <a href="https://interactive-residence.jacksonciek.workers.dev">3D residence tour</a>. More on <a href="https://jacksonciek.my.id/code">my site</a>.</sub></p>
 
 ## Tech stack
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="./assets/stack-mobile.svg" />
-    <img src="./assets/stack.svg" width="100%" alt="Scrolling list of technologies I work with, listed in full below" />
+    <source media="(max-width: 600px)" srcset="./assets/tech-mobile.svg" />
+    <img src="./assets/tech.svg" width="100%" alt="Languages: Python, SQL, R, JavaScript, TypeScript, PHP, Java, Kotlin, C, C++. AI and ML: LLMs, RAG, LangChain, OpenAI API, Gemini API, NLP, OCR, TensorFlow, OpenCV. Web: React, Next.js, Node.js, Laravel, Flask, Tailwind CSS, Three.js, HTML, CSS. Data: Pandas, NumPy, Jupyter, Excel, Streamlit, MySQL, Supabase, Firebase, ChromaDB, Weaviate. Tools: Git, GitHub, Docker, RabbitMQ, Cloudflare Workers, Postman, Claude Code. Design: Figma, Blender, Photoshop, Illustrator, Lightroom, Premiere Pro, After Effects." />
   </picture>
 </p>
-
-<details>
-<summary><b>Full list</b></summary>
-<br>
-
-| Area | Tools |
-|---|---|
-| Languages | Python, SQL, R, JavaScript, TypeScript, PHP, Java, Kotlin, C, C++ |
-| AI and machine learning | LLMs, RAG, LangChain, OpenAI API, Gemini API, NLP, OCR, TensorFlow, OpenCV |
-| Data | Pandas, NumPy, Jupyter Notebook, Excel, Streamlit, regression, clustering, data validation |
-| Databases | MySQL, Supabase, Firebase, ChromaDB, Weaviate, ERD modeling, normalization |
-| Web | React, Next.js, Node.js, Laravel, Flask, REST API, Tailwind CSS, Three.js, HTML/CSS |
-| Tools and platforms | Git, GitHub, Docker, RabbitMQ, Cloudflare Workers, Postman, Claude Code |
-| Design and media | Figma, Blender, Photoshop, Illustrator, Lightroom, Premiere Pro, After Effects |
-
-</details>
 
 ## Experience
 
@@ -168,4 +140,4 @@ I speak Indonesian and Hokkien natively, and English and Mandarin fluently.
 
 <p align="center"><sub>Stats are regenerated daily by a <a href="./.github/workflows/snake.yml">GitHub Action</a> in this repo.</sub></p>
 
-<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
+<img src="./assets/footer-wave.svg" width="100%" alt="Thanks for stopping by. Feel free to explore my repos below." />
