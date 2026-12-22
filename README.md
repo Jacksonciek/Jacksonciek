@@ -12,7 +12,16 @@
   <a href="https://www.instagram.com/jacksonciek/"><img src="./assets/link-instagram.svg" height="38" alt="Instagram" /></a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/typing-mobile.svg" />
+    <img src="./assets/typing.svg" width="100%" alt="Fresh CS graduate, 4.0 GPA. I build LLM and RAG products. I design what I ship. Math olympian turned coder." />
+  </picture>
+</p>
+
 ## About me
+
+<img align="right" src="./assets/coder.svg" width="290" alt="Animated developer working at two screens" />
 
 I'm an Informatics graduate of **Universitas Multimedia Nusantara**, named **Best Graduate among all students** with a 4.00/4.00 GPA and a full merit scholarship. I spent a year as an AI Engineer Intern delivering LLM, RAG, and data pipeline solutions for client companies.
 
@@ -109,6 +118,13 @@ I also design: posters, brochures, exhibition booths, and marketing campaigns. A
 
 ## Awards and certifications
 
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/trophies-mobile.svg" />
+    <img src="./assets/trophies.svg" width="100%" alt="Best Graduate among all students, full scholarship, 6 silver and 2 bronze math olympiad medals" />
+  </picture>
+</p>
+
 - **Full merit scholarship**, Universitas Multimedia Nusantara (2022 – 2026)
 - **International Mathematics Olympiads**, 6 silver and 2 bronze: TIMO, HKIMO, AIMO, SEAMO (2017 – 2019)
 - **IT Specialist, Artificial Intelligence**, Pearson (Aug 2026)
@@ -117,7 +133,25 @@ I also design: posters, brochures, exhibition booths, and marketing campaigns. A
 
 I speak Indonesian and Hokkien natively, and English and Mandarin fluently.
 
-## Contributions
+## GitHub stats
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-overview.svg" width="400" alt="Contributions, commits, public repos, and active days" />
+  <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-streak.svg" width="400" alt="Current and longest contribution streak" />
+  <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-languages.svg" width="400" alt="Main language per public repo" />
+  <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-weekdays.svg" width="400" alt="Contributions by day of the week" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-activity-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-activity.svg" width="100%" alt="Daily contributions over the last month" />
+  </picture>
+  <picture>
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-city-mobile.svg" />
+    <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/stats-city.svg" width="100%" alt="My contribution graph drawn as an isometric city" />
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -125,3 +159,7 @@ I speak Indonesian and Hokkien natively, and English and Mandarin fluently.
     <img src="https://raw.githubusercontent.com/Jacksonciek/Jacksonciek/output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake eating through my GitHub contribution graph" />
   </picture>
 </p>
+
+<p align="center"><sub>Stats are regenerated daily by a <a href="./.github/workflows/snake.yml">GitHub Action</a> in this repo.</sub></p>
+
+<img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by" />
