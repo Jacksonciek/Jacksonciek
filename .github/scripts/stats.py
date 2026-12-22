@@ -178,6 +178,41 @@ def city(weeks, w, total):
                ".c{transform-box:fill-box;transform-origin:bottom;animation:c 14s cubic-bezier(.3,.7,.2,1) infinite}@keyframes c{0%{transform:scaleY(.08)}8%,90%{transform:none}100%{transform:scaleY(.08)}}", body)
 
 
+def months(days, w):
+    """Last 12 calendar months as bars, busiest one highlighted, with three side facts."""
+    sums = Counter()
+    for d, c in days:
+        sums[(d.year, d.month)] += c
+    bars = sorted(sums.items())[-12:]
+    peak = max(n for _, n in bars) or 1
+    best = max(bars, key=lambda b: b[1])[0]
+    top_day, top = max(days, key=lambda d: d[1])
+    active = sum(1 for _, c in days if c) or 1
+    wide = w > 600
+    span, base, h = (640 if wide else w - 56), 268, 320 if wide else 430
+    step = span / len(bars)
+    body = text(28, 44, "Month by month", 24, TXT, 700)
+    for i, ((y, m), n) in enumerate(bars):
+        x, bh, hot = 28 + i * step, max(4, 160 * n / peak), (y, m) == best
+        name = dt.date(y, m, 1).strftime("%b")
+        body += (f'<rect class="v" style="animation-delay:{i*.12-9:.2f}s" x="{x:.1f}" y="{base-bh:.1f}" width="{step*.78:.1f}" height="{bh:.1f}" rx="{8 if wide else 5}" fill="{AMB if hot else "#35568A"}"/>'
+                 + text(f"{x+step*.39:.1f}", 296, name if wide else name[0], 18, TXT if hot else MUT, 600, 'text-anchor="middle"'))
+        if wide or hot:
+            body += text(f"{x+step*.39:.1f}", f"{base-8-bh:.1f}", n, 18, AMB if hot else MUT, 600, 'text-anchor="middle"')
+    facts = [(top, f"on {top_day.day} {top_day:%b}, my busiest day", "best day"), (f"{sum(c for _, c in days)/active:.1f}", "per active day", "per active day"),
+             (dt.date(*best, 1).strftime("%b"), "is the busiest month", "best month")]
+    for i, (n, long, short) in enumerate(facts):
+        if wide:
+            y = 62 + i * 82
+            body += text(708, y + 34, n, 38, TXT, 700) + text(708, y + 60, long, 19)
+            if i:
+                body += f'<path d="M708,{y-8}H972" stroke="{LINE}" stroke-width="2"/>'
+        else:
+            body += text(28 + i * 156, 366, n, 36, TXT, 700) + text(28 + i * 156, 396, short, 19)
+    return svg(w, h, "Contributions by month: " + ", ".join(f"{dt.date(y, m, 1):%b} {n}" for (y, m), n in bars),
+               ".v{transform-box:fill-box;transform-origin:bottom;animation:v 12s cubic-bezier(.3,.7,.2,1) infinite}@keyframes v{0%{transform:scaleY(.03)}9%,94%{transform:none}100%{transform:scaleY(.03)}}", body)
+
+
 def main(login, out):
     user = fetch(login)
     contrib = user["contributionsCollection"]
@@ -193,6 +228,8 @@ def main(login, out):
         "streak": streak(*streaks(counts), counts[-14:]),
         "languages": languages(langs),
         "weekdays": weekdays(days),
+        "months": months(days, 1000),
+        "months-mobile": months(days, 500),
         "activity": activity(days[-31:], 1000),
         "activity-mobile": activity(days[-14:], 500),
         "city": city(weeks, 1000, total),
