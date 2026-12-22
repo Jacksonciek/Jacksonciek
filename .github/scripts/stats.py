@@ -10,8 +10,8 @@ import urllib.request
 from collections import Counter
 from html import escape
 
-INK, LINE, TILE = "#0B1424", "#24395A", "#14223B"
-AMB, COR, SKY, TXT, MUT = "#FFB84D", "#FF7A59", "#6CB8FF", "#F3F6FB", "#A9B8CF"
+INK, LINE, TILE = "#0D1117", "#30363D", "#161B22"
+AMB, COR, SKY, TXT, MUT = "#39D353", "#26A641", "#C9D1D9", "#F0F6FC", "#8B949E"
 FONT = "font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif"
 REDUCED = "@media (prefers-reduced-motion:reduce){*{animation:none!important}}"
 QUERY = """query($login:String!){user(login:$login){
@@ -103,7 +103,7 @@ def languages(names):
         y, w = 84 + i * 44, 200 * n / peak
         body += text(28, y + 7, name, 20, TXT, 600) + text(472, y + 7, n, 20, MUT, 600, 'text-anchor="end"')
         body += (f'<rect x="220" y="{y-6}" width="200" height="12" rx="6" fill="{TILE}"/>'
-                 f'<rect class="b" style="animation-delay:{i*.3-7:.1f}s" x="220" y="{y-6}" width="{w:.1f}" height="12" rx="6" fill="{[AMB, SKY, COR][i % 3]}"/>')
+                 f'<rect class="b" style="animation-delay:{i*.3-7:.1f}s" x="220" y="{y-6}" width="{w:.1f}" height="12" rx="6" fill="{AMB if i == 0 else COR}"/>')
     return svg(500, 310, "Main language per public repo: " + ", ".join(f"{a} {b}" for a, b in top), BAR, body)
 
 
@@ -116,7 +116,7 @@ def weekdays(days):
     body = text(28, 44, "Busiest day of the week", 24, TXT, 700)
     for i, n in enumerate(sums):
         x, h = 32 + i * 64, max(4, 150 * n / peak)
-        body += (f'<rect class="v" style="animation-delay:{i*.18:.2f}s" x="{x}" y="{256-h:.1f}" width="48" height="{h:.1f}" rx="8" fill="{AMB if i == best else "#35568A"}"/>'
+        body += (f'<rect class="v" style="animation-delay:{i*.18:.2f}s" x="{x}" y="{256-h:.1f}" width="48" height="{h:.1f}" rx="8" fill="{AMB if i == best else "#006D32"}"/>'
                  + text(x + 24, 284, names[i], 18, TXT if i == best else MUT, 600, 'text-anchor="middle"')
                  + text(x + 24, f"{248-h:.1f}", n, 17, TXT if i == best else MUT, 600, 'text-anchor="middle"'))
     return svg(500, 310, "Contributions by weekday: " + ", ".join(f"{a} {b}" for a, b in zip(names, sums)),
@@ -133,12 +133,12 @@ def activity(days, w):
     for v in sorted({0, peak // 2, peak}):
         y = base - (base - top) * v / peak
         body += f'<path d="M{left},{y:.1f}H{right}" stroke="{LINE}" stroke-width="1"/>' + text(left - 10, f"{y+6:.1f}", v, 17, MUT, 400, 'text-anchor="end"')
-    body += (f'<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="{SKY}" stop-opacity=".45"/><stop offset="1" stop-color="{SKY}" stop-opacity="0"/></linearGradient></defs>'
+    body += (f'<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="{AMB}" stop-opacity=".45"/><stop offset="1" stop-color="{AMB}" stop-opacity="0"/></linearGradient></defs>'
              f'<path class="a" d="{line}L{right},{base}L{left},{base}z" fill="url(#g)"/>'
-             f'<path class="l" pathLength="100" d="{line}" fill="none" stroke="{SKY}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>')
+             f'<path class="l" pathLength="100" d="{line}" fill="none" stroke="{AMB}" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>')
     for i, (x, y) in enumerate(P):
         if days[i][1]:
-            body += f'<circle class="d" style="animation-delay:{i*.09-9:.2f}s" cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{AMB}"/>'
+            body += f'<circle class="d" style="animation-delay:{i*.09-9:.2f}s" cx="{x:.1f}" cy="{y:.1f}" r="5" fill="{TXT}"/>'
     fmt = lambda d: f"{d.day} {d:%b}"
     body += text(left, 278, fmt(days[0][0]), 18) + text(right, 278, fmt(days[-1][0]), 18, MUT, 400, 'text-anchor="end"')
     return svg(w, h, f"{sum(c for _, c in days)} contributions in the last {len(days)} days",
@@ -154,7 +154,7 @@ def city(weeks, w, total):
     vx, vy = -7.5, 9.5
     ox, oy = 84, 176
     peak = max(c for wk in weeks for _, c in wk) or 1
-    shades = [("#22375A", "#2C4A78", "#4A74B3"), ("#2F6CA8", "#438CCB", "#6CB8FF"), ("#C07E1F", "#DC9A35", "#FFB84D"), ("#B94A2E", "#DB6243", "#FF7A59")]
+    shades = [("#0A3320", "#0C3B24", "#0E4429"), ("#004F24", "#005E2B", "#006D32"), ("#1B7A30", "#208F38", "#26A641"), ("#2A9C3E", "#31B848", "#39D353")]
     a, b = .8, .8
     span = "a year" if n > 40 else f"{n} weeks"
     body = text(28, 46, "Contribution city", 24, TXT, 700) + text(28, 76, f"{total:,} contributions in {span}. Taller is busier.", 19)
@@ -195,7 +195,7 @@ def months(days, w):
     for i, ((y, m), n) in enumerate(bars):
         x, bh, hot = 28 + i * step, max(4, 160 * n / peak), (y, m) == best
         name = dt.date(y, m, 1).strftime("%b")
-        body += (f'<rect class="v" style="animation-delay:{i*.12-9:.2f}s" x="{x:.1f}" y="{base-bh:.1f}" width="{step*.78:.1f}" height="{bh:.1f}" rx="{8 if wide else 5}" fill="{AMB if hot else "#35568A"}"/>'
+        body += (f'<rect class="v" style="animation-delay:{i*.12-9:.2f}s" x="{x:.1f}" y="{base-bh:.1f}" width="{step*.78:.1f}" height="{bh:.1f}" rx="{8 if wide else 5}" fill="{AMB if hot else "#006D32"}"/>'
                  + text(f"{x+step*.39:.1f}", 296, name if wide else name[0], 18, TXT if hot else MUT, 600, 'text-anchor="middle"'))
         if wide or hot:
             body += text(f"{x+step*.39:.1f}", f"{base-8-bh:.1f}", n, 18, AMB if hot else MUT, 600, 'text-anchor="middle"')
